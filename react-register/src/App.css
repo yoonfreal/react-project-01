@@ -1,0 +1,13 @@
+.card {
+  background-color: white;
+  width: 300px;
+  padding: 16px;
+  border-radius: 8px;
+}
+.output {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.output span {
+  color: red;
+}
